@@ -1,2 +1,2 @@
-# spirah-issues
-Report and discuss issues of spirah
+# spirah-release
+Publish releases, report and discuss issues of spirah
